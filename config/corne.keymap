@@ -21,10 +21,10 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&lt 4 ESCAPE  &kp Q  &kp W  &kp E      &kp R  &kp T        &kp Y          &kp U        &kp I      &kp O    &kp P     &kp EQUAL
-&kp LCTRL     &kp A  &kp S  &kp D      &kp F  &kp G        &kp H          &kp J        &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LSHFT     &kp Z  &kp X  &kp C      &kp V  &kp B        &kp N          &kp M        &kp COMMA  &kp DOT  &kp FSLH  &kp RIGHT_GUI
-                            &lt 3 TAB  &mo 1  &kp SPACE    &kp BACKSPACE  &lt 2 ENTER  &kp RALT
+&lt 4 ESCAPE  &kp Q  &kp W  &kp E      &kp R  &kp T        &kp Y     &kp U        &kp I      &kp O    &kp P     &kp BACKSPACE
+&kp LCTRL     &kp A  &kp S  &kp D      &kp F  &kp G        &kp H     &kp J        &kp K      &kp L    &kp SEMI  &kp SQT
+&kp LSHFT     &kp Z  &kp X  &kp C      &kp V  &kp B        &kp N     &kp M        &kp COMMA  &kp DOT  &kp FSLH  &kp EQUAL
+                            &lt 3 TAB  &mo 1  &kp SPACE    &kp LGUI  &lt 2 ENTER  &kp RALT
             >;
         };
 
@@ -38,7 +38,7 @@
             bindings = <
 &kp ESCAPE        &kp N1         &kp N2          &kp N3            &kp N4                &kp N5                   &kp N6             &kp N7          &kp N8          &kp N9           &kp N0         &kp BSPC
 &kp LEFT_CONTROL  &kp AMPERSAND  &kp UNDERSCORE  &kp MINUS         &kp LEFT_BRACE        &kp RIGHT_BRACE          &kp LEFT_BRACKET   &kp PAGE_UP     &kp UP          &kp PAGE_DOWN    &kp ASTERISK   &kp GRAVE
-&kp LSHFT         &kp PERCENT    &kp LESS_THAN   &kp GREATER_THAN  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS    &kp RIGHT_BRACKET  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp BACKSLASH  &kp RIGHT_GUI
+&kp LSHFT         &kp PERCENT    &kp LESS_THAN   &kp GREATER_THAN  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS    &kp RIGHT_BRACKET  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp BACKSLASH  &kp TILDE
                                                  &kp TAB           &trans                &kp SPACE                &kp RET            &trans          &kp RALT
             >;
         };
@@ -60,7 +60,7 @@
 
         layer3 {
             bindings = <
-&kp ESCAPE  &trans  &trans          &kp UP_ARROW    &trans           &trans    &kp PRINTSCREEN  &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &trans  &trans
+&kp ESCAPE  &trans  &kp PAGE_UP     &kp UP_ARROW    &kp PAGE_DOWN    &trans    &kp PRINTSCREEN  &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &trans  &trans
 &trans      &trans  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans    &trans           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans  &trans
 &trans      &trans  &trans          &trans          &trans           &trans    &trans           &msc SCRL_LEFT  &mkp MCLK       &msc SCRL_RIGHT  &trans  &trans
                                     &trans          &trans           &trans    &trans           &trans          &trans
